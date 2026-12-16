@@ -40,6 +40,10 @@ The packaging for the ChatGPT and Codex directory lives on the [`openai` branch]
 - **The command-line tool:** **Transcribe a recording** runs it on your computer. In local mode the audio stays on your computer and is transcribed by the OpenWhispr desktop app. In cloud mode the audio, but not the file's path, is uploaded to OpenWhispr's API (`api.openwhispr.com`) for transcription. A transcript you choose to save becomes a note in your account.
 - **More detail:** see OpenWhispr's [privacy policy](https://openwhispr.com/privacy) and the guide to [connecting AI tools to OpenWhispr](https://docs.openwhispr.com/help/ai-tools/connect-ai-tools).
 
+## Recording other people
+
+This plugin doesn't record anyone. It works with meetings you've already recorded in OpenWhispr and audio files you choose. Those can include other people's voices, so tell everyone before you record, and get their consent where the law requires it. Only transcribe or share recordings you have the right to use.
+
 ## Support
 
 Email [support@openwhispr.com](mailto:support@openwhispr.com) or open an issue in this repository.

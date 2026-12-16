@@ -1,8 +1,8 @@
 {
   "name": "openwhispr",
   "displayName": "OpenWhispr",
-  "version": "1.0.0",
-  "description": "Use your OpenWhispr meetings, notes, dictionary and snippets from your AI assistant: recap a meeting and save it back, ask what was said, teach OpenWhispr new words, build voice shortcuts, review your week, and transcribe recordings.",
+  "version": "1.0.1",
+  "description": "Use your OpenWhispr meetings, notes, dictionary and snippets from your AI assistant: recap a meeting and save it back, ask what was said, teach OpenWhispr new words, build voice shortcuts, review your week, and transcribe recordings. Works with meetings you've already recorded and files you choose. Tell everyone before you record them, and get consent where required.",
   "author": {
     "name": "OpenWhispr",
     "email": "support@openwhispr.com",
