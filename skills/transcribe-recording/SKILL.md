@@ -8,6 +8,8 @@ argument-hint: "<audio file> [--save to <folder>]"
 
 Use the OpenWhispr command-line tool (`openwhispr`) to transcribe audio files, because it sends the file straight to OpenWhispr. The connector's `transcribe_audio` tool takes the audio inline in the tool call, as base64 text, and is capped at 3 MB, so every byte would have to pass through the conversation. That is only workable for a clip of a few seconds. Don't use it for real recordings.
 
+If the user asks for help recording other people, remind them to tell everyone first and get consent where required. Never help record someone secretly.
+
 ## When commands can't run
 
 If the assistant has no terminal on the user's computer, or cannot access the audio file there, it cannot run the local CLI. A hosted sandbox does not provide access to the user's desktop app or files. Explain the alternative in two lines: open the file in the OpenWhispr desktop app, which transcribes it into a new note, then ask the assistant about that note. The plugin's meeting recap and note search work on it from there.

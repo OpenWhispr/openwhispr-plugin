@@ -10,6 +10,8 @@ Turn an OpenWhispr meeting into a recap the user can act on, and save it where t
 
 The OpenWhispr connector provides the tools used here (`list_notes`, `search_notes`, `get_note`, `get_note_transcript`, `list_folders`, `update_note`, `create_note`). If they aren't available, ask the user to connect OpenWhispr in their assistant's plugin or connection settings. Complete sign-in through the secure connection flow; never ask for a password, login code or API key in the conversation.
 
+If the user asks for help recording other people, remind them to tell everyone first and get consent where required. Never help record someone secretly.
+
 ## 1. Find the meeting
 
 Recorded meetings are often titled "Untitled Note" and keep everything in their transcript, and `search_notes` doesn't read transcripts. So:
